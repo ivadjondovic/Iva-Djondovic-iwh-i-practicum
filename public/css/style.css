@@ -56,3 +56,49 @@ input[type="submit"] {
     padding: .375rem 1rem;
     margin-top: 10px;
 }
+
+p {
+    margin: 0 1rem 1rem 1rem;
+}
+
+table {
+    margin: 1rem;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+form {
+    margin: 1rem;
+    max-width: 320px;
+}
+
+form label {
+    margin-top: 0.75rem;
+}
+
+form label:first-child {
+    margin-top: 0;
+}
+
+form input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.4rem 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form input[type="submit"] {
+    margin-top: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
